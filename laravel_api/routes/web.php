@@ -14,6 +14,6 @@ Route::get('/support', function () {
         ->getMessage();
 
     return [
-        'message' => $agent->getContent(),
+        'reply' => $agent->getContent(),
     ];
 });
